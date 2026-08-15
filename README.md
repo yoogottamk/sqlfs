@@ -1,3 +1,5 @@
+
+
 # `sqlfs`
 A fuse filesystem that stores data on an SQL dbs.
 
@@ -12,7 +14,7 @@ mkdir mnt
 sqlfs init
 
 # mounts the fuse fs
-sqlfs mount
+sqlfs mount mnt
 # keep this running^
 
 # open a new terminal and
